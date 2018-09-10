@@ -1,4 +1,5 @@
-**During a brief meeting, our team discussed three possible projects to work on during the semester. In our decision, there was a lot of focus on accessibility, which has been a largely overlooked in the field until relatively recently. In order of our interests, these projects include:**
+**During a brief meeting, our team discussed three possible projects to work on during the semester. In our decision, there was a lot of focus on accessibility, which has been a largely overlooked in the field until relatively recently. In order of our interests, these projects include:**\
+**UPDATE 9-10-18: The team has chosen to go with Amara as our project**
 
 ### [#1 Amara](https://amara.org/en/)
 _Amara gives individuals, communities, and larger organizations the power to overcome accessibility and language barriers for online video. The tools are free and open source and make the work of subtitling and translating video simpler, more appealing, and, most of all, more collaborative._
